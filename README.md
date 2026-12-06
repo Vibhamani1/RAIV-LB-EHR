@@ -20,7 +20,7 @@ The frozen Phase 10D evaluation compares cyclic (periodic), random, risk, hybrid
 - `heldout_paired_results.csv`, `cap5_summary.csv`: reported results tables.
 - `figure1_detection_cap5.png`, `figure2_quota_sensitivity.png`: figures.
 - `requirements.txt`: Python dependencies.
-- `SOURCE_MANIFEST.sha256`: manifest from the original packaged directory layout; **paths do not match this flattened GitHub upload**, so it must be regenerated before a release.
+- `SOURCE_MANIFEST.sha256`: SHA-256 checksums regenerated for the flattened GitHub layout (excludes the mutable README and the manifest itself). Verify with `sha256sum -c SOURCE_MANIFEST.sha256` on systems with `sha256sum`.
 
 ## Install and test
 
@@ -49,4 +49,4 @@ All records, signals and attacks are synthetic. The simulator uses trusted in-me
 
 ## Release status
 
-**Pre-release research repository.** A complete independent rerun, output comparison, manifest regeneration and license decision are pending before a versioned release or Zenodo DOI. No DOI is claimed yet.
+**Pre-release research repository.** The held-out benchmark was independently rerun: all 5,760 policy evaluations matched the saved output across every non-timing field; elapsed and CPU timings varied across runs. All six unit tests passed. A license decision and release review remain before a versioned release or Zenodo DOI. No DOI is claimed yet.
