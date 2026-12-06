@@ -1,0 +1,26 @@
+{
+  "jobs": 960,
+  "policy_episodes": 5760,
+  "settings": {
+    "seed_start": 2000,
+    "seeds": 20,
+    "windows": 20,
+    "records": 60,
+    "caps": [
+      3,
+      5,
+      8,
+      10
+    ],
+    "out": "heldout"
+  },
+  "caveats": [
+    "Synthetic only",
+    "Independent held-out seeds 2000-2019; algorithm unchanged from Phase 10B",
+    "80% age quota selected before development run",
+    "Risk scores reflect stipulated synthetic latent variables",
+    "Access-only has unequal quota and is excluded from equal-budget comparisons",
+    "Trusted in-memory checkpoint; no rollback protection",
+    "No hard CPU budget"
+  ]
+}
