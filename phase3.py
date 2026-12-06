@@ -6,7 +6,7 @@ import numpy as np
 from sklearn.ensemble import IsolationForest
 
 ROOT=Path(__file__).resolve().parent
-spec=importlib.util.spec_from_file_location('lb3', ROOT/'legacy'/'lbehr_validated.py')
+spec=importlib.util.spec_from_file_location('lb3', ROOT/'lbehr_validated.py')
 lb=importlib.util.module_from_spec(spec);spec.loader.exec_module(lb)
 
 def canonical(obj): return json.dumps(obj,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()
