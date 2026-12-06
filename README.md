@@ -1,5 +1,7 @@
 # RAIV-LB-EHR: Risk-Adaptive Integrity Verification for Synthetic EHR Records
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24903030.svg)](https://doi.org/10.5281/zenodo.24903030)
+
 Research reproducibility repository for a comparative study of risk-adaptive and periodic integrity verification in a synthetic electronic health record (EHR) setting.
 
 **Authors:** Vibha Mani and Shruti Jaiswal  
@@ -47,6 +49,12 @@ This generates `heldout/episodes.csv`, `heldout/summary.csv` and `heldout/COMPLE
 
 All records, signals and attacks are synthetic. The simulator uses trusted in-memory integrity checkpoints, not a deployed blockchain or real hospital records. It does not demonstrate rollback resistance, clinical readiness, validated risk prediction or a hard CPU-time guarantee. Verification quotas are equal for cyclic and age-aware policies; the access-only baseline is not an equal-effort comparator in all settings. Exploratory bootstrap intervals are not adjusted for multiple comparisons. The held-out seeds have already been inspected and should not be treated as untouched evidence after algorithm tuning.
 
-## Release status
+## Release and citation
 
-**Pre-release research repository.** The held-out benchmark was independently rerun: all 5,760 policy evaluations matched the saved output across every non-timing field; elapsed and CPU timings varied across runs. All six unit tests passed. A license decision and release review remain before a versioned release or Zenodo DOI. No DOI is claimed yet.
+**Published GitHub release:** [v1.0.1](https://github.com/Vibhamani1/RAIV-LB-EHR/releases/tag/v1.0.1)  
+**Zenodo DOI (reported by repository owner):** [10.5281/zenodo.24903030](https://doi.org/10.5281/zenodo.24903030)  
+**Software license:** [MIT](LICENSE). The dataset's reuse terms should be confirmed separately.
+
+When citing this research artifact, use the authors, title, version, publication year, and DOI shown on the Zenodo record. Do not confuse the version-specific DOI with a concept DOI if Zenodo displays both.
+
+**Suggested data/code availability statement:** The synthetic experimental code, saved benchmark outputs, and analysis materials associated with this study are publicly available in the RAIV-LB-EHR GitHub repository and archived on Zenodo at https://doi.org/10.5281/zenodo.24903030. No patient data were used.
